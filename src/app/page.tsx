@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Inter } from "next/font/google";
+import Footer from "@/components/Footer";
+import Navbar from "@/components/Navbar";
+
 
 const inter = Inter({
   subsets: ["latin"],
@@ -18,9 +21,10 @@ export const metadata: Metadata = {
 
 export default function Home() {
   return (
-      <footer className={styles.footer}>
-        
-      </footer>
-    </div>
+    <>
+      <Navbar />
+      
+      <Footer />
+    </>
   );
 }
